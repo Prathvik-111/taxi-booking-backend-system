@@ -1,0 +1,9 @@
+$kind: collection
+variables:
+  register_captain: ""
+  login_captain: ""
+  profile_captain: ""
+  captain_logout: ""
+  toggle_captain_status: ""
+  new - ride: ""
+  accept ride: ""

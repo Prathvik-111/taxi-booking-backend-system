@@ -1,0 +1,5 @@
+name: Globals
+values:
+  - key: register
+    value: ''
+    enabled: true

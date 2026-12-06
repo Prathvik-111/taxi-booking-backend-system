@@ -1,0 +1,6 @@
+$kind: collection
+variables:
+  register_user: ""
+  login_user: ""
+  profile_user: ""
+  logout_user: ""
